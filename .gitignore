@@ -367,3 +367,8 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# Local tool caches and working files
+.dotnet-home/
+tmp/
+output/
